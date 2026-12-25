@@ -17,18 +17,23 @@ Packages for [Homebrew](https://brew.sh).
 brew install gamer-h2/tap/pint
 ```
 
-PintPour needs pint, and Homebrew wants each package from a tap to be named, so give both:
+PintPour needs pint, and Homebrew only trusts the packages you name, so name both. Then
+run `pintpour` once, which puts the app in `/Applications` and opens it:
 
 ```sh
 brew install gamer-h2/tap/pint gamer-h2/tap/pintpour
 pintpour
 ```
 
+With only `pintpour` named, Homebrew stops and asks you to trust `pint`. To trust
+everything here, now and in future, run `brew trust gamer-h2/tap` instead.
+
 Use the full names. Homebrew has an unrelated package that is also called `pint`.
 Updates arrive with `brew upgrade` or `pint up`.
 
 If you installed pint another way before, delete that copy first:
-`rm "$(brew --prefix)/bin/pint"`. The same goes for PintPour in `/Applications`.
+`rm "$(brew --prefix)/bin/pint"`. PintPour in `/Applications` is replaced for you.
+Before uninstalling PintPour, run `pintpour --remove`.
 
 ## Maintaining
 
