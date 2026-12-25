@@ -8,8 +8,8 @@ class Pintpour < Formula
   depends_on "gamer-h2/tap/pint"
   depends_on macos: :sonoma
 
-  # Built here rather than downloaded as a cask: it is not notarised by Apple,
-  # so macOS would block a ready-made copy.
+  # Not a cask: the app is not notarised by Apple, so macOS would block a
+  # ready-made copy. One built here is fine.
   def install
     system "./build.sh"
     prefix.install "build/PintPour.app"

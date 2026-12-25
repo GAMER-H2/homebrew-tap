@@ -13,13 +13,13 @@ Packages for [Homebrew](https://brew.sh).
 
 ## Install
 
-```
+```sh
 brew install gamer-h2/tap/pint
 ```
 
 PintPour needs pint, and Homebrew wants each package from a tap to be named, so give both:
 
-```
+```sh
 brew install gamer-h2/tap/pint gamer-h2/tap/pintpour
 pintpour
 ```
