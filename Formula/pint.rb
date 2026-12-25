@@ -13,13 +13,6 @@ class Pint < Formula
     generate_completions_from_executable(bin/"pint", "completion")
   end
 
-  def caveats
-    <<~EOS
-      homebrew/core has an unrelated formula that is also called pint. Use the full
-      name for this one: brew install gamer-h2/tap/pint
-    EOS
-  end
-
   test do
     assert_match version.to_s, shell_output("#{bin}/pint --version")
     assert_match "one front end for Homebrew and MacPorts", shell_output("#{bin}/pint help")
